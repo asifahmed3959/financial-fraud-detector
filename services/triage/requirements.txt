@@ -3,3 +3,5 @@ uvicorn==0.29.0
 kafka-python==2.0.2
 pydantic==2.7.0
 python-dotenv==1.0.1
+xgboost>=2.0
+numpy>=1.26

@@ -1,0 +1,19 @@
+{
+  "model_version": "xgb-v1",
+  "features": [
+    "log_amount",
+    "is_high_risk_country",
+    "is_foreign",
+    "hour",
+    "is_odd_hour",
+    "merchant_category_code",
+    "payment_method_code"
+  ],
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "cv_roc_auc_mean": 0.9985,
+  "cv_roc_auc_std": 0.001,
+  "n_train": 12000,
+  "n_test": 3000,
+  "fraud_rate": 0.15
+}
